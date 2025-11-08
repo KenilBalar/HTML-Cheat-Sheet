@@ -12,10 +12,12 @@ This HTML cheat sheet includes:
 - 📋 Lists  
 - 📊 Tables  
 - 🧾 Forms and Input Elements  
+- 💻 Programmatic/Inline Tags
 - 🧩 Semantic Tags  
 - ⚙️ Embedded Content  
 - 🧭 Scripting Tags  
 - 🌐 Global Attributes
+- 🦾 Accessibility (ARIA)
 
 ---
 
