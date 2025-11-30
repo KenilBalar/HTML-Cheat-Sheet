@@ -28,9 +28,9 @@
 * `<sub>` / `<sup>`: Subscript / Superscript.
 * `<abbr>`: Abbreviation.
 * `<cite>`: Citation.
-* `<code>` / `<pre>`: Code and preformatted text.
 * `<blockquote>` / `<q>`: Block and inline quotations.
 * `<span>` / `<div>`: Generic inline/block containers.
+* `<dfn>`: Represents the defining instance of a term, typically used to highlight the term being defined.
 
 ---
 
@@ -84,6 +84,16 @@
 
 ---
 
+## 💻 Programmatic/Inline Tags
+
+* `<kbd>`: Represents keyboard input.
+* `<samp>`: Output from a computer program.
+* `<var>`: Variable name in mathematical expressions or programming context.
+* `<code>`: Defines a piece of computer code.
+* `<pre>`: Defines preformatted text.
+
+---
+
 ## 🧩 Semantic Tags
 
 * `<header>` / `<footer>`: Page regions.
@@ -123,6 +133,14 @@
 These can be used with most elements:
 
 * `class`, `id`, `style`, `title`, `lang`, `dir`, `tabindex`, `contenteditable`, `draggable`, `hidden`, `accesskey`, `data-*`
+
+---
+
+## 🦾 Accessibility (ARIA)
+
+Use ARIA attributes and roles for better accessibility:
+
+* `aria-label`, `aria-hidden`, `role`, `aria-labelledby`, `aria-describedby`, `aria-live`, `aria-expanded`, `aria-checked`, `aria-selected`, `aria-disabled`, `aria-required`, `aria-invalid`, `aria-controls`, `aria-modal`
 
 ---
 
